@@ -40,10 +40,12 @@
 
   homebrew = {
     enable = true;
+    global.brewfile = true;
+
     onActivation = {
-      autoUpdate = true;
-      cleanup = "uninstall";
-      upgrade = true;
+      autoUpdate = false;
+      upgrade = false;
+      cleanup = "none";
     };
   };
 
