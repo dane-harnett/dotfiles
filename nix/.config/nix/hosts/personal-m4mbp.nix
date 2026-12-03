@@ -53,6 +53,7 @@
   # home.homeDirectory = "/Users/${userSettings.userName}";
   aerospace.enable = true;
   antidote.enable = true;
+  antigravity-cli.enable = true;
   atuin.enable = true;
   bitwarden.enable = true;
   # borders.enable = true;
