@@ -1,7 +1,6 @@
 {
   config,
   lib,
-  pkgs,
   ...
 }:
 let
@@ -15,8 +14,11 @@ in
   };
 
   config = lib.mkIf cfg.enable {
-    environment.systemPackages = [
-      pkgs.karabiner-elements
-    ];
+    homebrew = {
+      enable = true;
+      casks = [
+        "karabiner-elements"
+      ];
+    };
   };
 }
