@@ -17,13 +17,13 @@
     # plain files is through 'home.file'.
     file = {
       ".codex/AGENTS.md".source =
-        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/projects/personal/dotfiles/agent-instructions/global-agent-instructions.md";
+        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/projects/personal/dotfiles/agent-instructions/AGENTS.md";
       ".codex/AGENTS.md".force = true;
       ".claude/CLAUDE.md".source =
-        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/projects/personal/dotfiles/agent-instructions/claude.md";
+        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/projects/personal/dotfiles/agent-instructions/AGENTS.md";
       ".claude/CLAUDE.md".force = true;
       ".gemini/GEMINI.md".source =
-        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/projects/personal/dotfiles/agent-instructions/gemini.md";
+        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/projects/personal/dotfiles/agent-instructions/AGENTS.md";
       ".gemini/GEMINI.md".force = true;
       ".config/aerospace".source =
         config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/projects/personal/dotfiles/aerospace/.config/aerospace";
