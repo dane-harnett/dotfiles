@@ -2,5 +2,7 @@
 
 set -e
 
-cd "${0:A:h}/.."
-sudo darwin-rebuild switch --flake "$(readlink -f "$HOME/.config/nix")#personal-m4mbp"
+flake="${0:A:h}/../nix/.config/nix"
+
+nix flake check --no-update-lock-file "$flake"
+sudo darwin-rebuild switch --no-update-lock-file --flake "$flake#personal-m4mbp"
