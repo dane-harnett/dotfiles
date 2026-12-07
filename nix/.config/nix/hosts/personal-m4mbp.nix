@@ -62,7 +62,7 @@
   carapace.enable = true;
   cargo.enable = true;
   chatgpt.enable = true;
-  cmux.enable = true;
+  cmux.enable = false;
   codex.enable = true;
   docker.enable = true;
   discord.enable = true;
