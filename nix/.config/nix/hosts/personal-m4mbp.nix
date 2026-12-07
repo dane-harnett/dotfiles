@@ -43,8 +43,8 @@
     global.brewfile = true;
 
     onActivation = {
-      autoUpdate = false;
-      upgrade = false;
+      autoUpdate = true;
+      upgrade = true;
       cleanup = "none";
     };
   };
